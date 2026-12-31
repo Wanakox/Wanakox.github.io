@@ -11791,3 +11791,21 @@ pre .code {
  .about-section .about-card { padding: 30px 24px; }
  .section { padding: 50px 0; }
 }
+
+/* Capturas de TripPlanner */
+.blog-card.achievement-card .img-holder.screenshot-holder img {
+  height: 550px !important;
+  object-fit: contain !important;
+  background: #f8f9fa;
+}
+
+/* Flechas y puntos visibles sobre fondo claro */
+#tripplannerCarousel .carousel-control-prev-icon,
+#tripplannerCarousel .carousel-control-next-icon { filter: invert(1); }
+#tripplannerCarousel .carousel-indicators li { background-color: #343a40; }
+
+@media (max-width: 768px) {
+  .blog-card.achievement-card .img-holder.screenshot-holder img {
+    height: 240px !important;
+  }
+}
